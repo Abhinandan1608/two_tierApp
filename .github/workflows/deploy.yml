@@ -23,4 +23,4 @@ jobs:
     - uses: docker/build-push-action@v5
       with:
         push: true
-        tags: username/two-tier-app:latest
+        tags: abhinandan1608/two-tier-app:latest
